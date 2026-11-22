@@ -22,8 +22,8 @@ acum = (fator - 1) * 100
 assert len(dados) == 153 and round(acum, 2) == 8.33, (len(dados), acum)
 
 cab = [
-    "Banco Central do Brasil - Sistema Gerenciador de Series Temporais (SGS)",
-    "Serie 12: Taxa de juros - CDI (% ao dia)",
+    "Elaborado pelos autores a partir de dados publicos do Banco Central do Brasil",
+    "Sistema Gerenciador de Series Temporais (SGS), serie 12: Taxa de juros - CDI (% ao dia)",
     "Fonte: https://api.bcb.gov.br/dados/serie/bcdata.sgs.12/dados",
     "Consulta: dataInicial=06/04/2026, dataFinal=12/11/2026. Acesso em 19/11/2026.",
     f"Dias uteis no periodo: {len(dados)}. CDI acumulado no periodo: {acum:.2f}%.",

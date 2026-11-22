@@ -498,8 +498,9 @@ FUNCTION {article}
 	}
   if$
   new.block
-  %note output
   output.year.check                                     % apalike
+  new.block
+  note output                                           % versão consultada, após o ano
   fin.entry
   doi empty$ { skip$ } { "\url{https://doi.org/" doi * "}" * write$ } if$
 }
@@ -534,8 +535,9 @@ FUNCTION {book}
   if$
   format.edition output
   new.block
-  %note output
   output.year.check                             % special for apalike
+  new.block
+  note output                                           % versão consultada, após o ano
   fin.entry
 }
 
@@ -550,8 +552,9 @@ FUNCTION {booklet}
   howpublished output
   address output
   new.block
-  %note output
   output.year.check                                     % apalike
+  new.block
+  note output                                           % versão consultada, após o ano
   fin.entry
 }
 
@@ -587,8 +590,9 @@ FUNCTION {inbook}
   if$
   format.edition output
   new.block
-  %note output
   output.year.check                             % special for apalike
+  new.block
+  note output                                           % versão consultada, após o ano
   fin.entry
 }
 
@@ -615,8 +619,9 @@ FUNCTION {incollection}
     }
   if$
   new.block
-  %note output
   output.year.check                                     % apalike
+  new.block
+  note output                                           % versão consultada, após o ano
   fin.entry
 }
 
@@ -643,8 +648,9 @@ FUNCTION {inproceedings}
     }
   if$
   new.block
-  %note output
   output.year.check                                     % apalike
+  new.block
+  note output                                           % versão consultada, após o ano
   fin.entry
   doi empty$ { skip$ } { "\url{https://doi.org/" doi * "}" * write$ } if$
 }
@@ -663,8 +669,9 @@ FUNCTION {manual}
   address output
   format.edition output
   new.block
-  %note output
   output.year.check                                     % apalike
+  new.block
+  note output                                           % versão consultada, após o ano
   fin.entry
 }
 
@@ -680,8 +687,9 @@ FUNCTION {mastersthesis}
   school "school" output.check
   address output
   new.block
-  %note output
   output.year.check                                     % apalike
+  new.block
+  note output                                           % versão consultada, após o ano
   fin.entry
 }
 
@@ -695,8 +703,9 @@ FUNCTION {misc}
   new.block
   howpublished output
   new.block
-  %note output
   output.year.check                                     % apalike
+  new.block
+  note output                                           % versão consultada, após o ano
   fin.entry
 }
 
@@ -712,8 +721,9 @@ FUNCTION {phdthesis}
   school "school" output.check
   address output
   new.block
-  %note output
   output.year.check                                     % apalike
+  new.block
+  note output                                           % versão consultada, após o ano
   fin.entry
 }
 
@@ -731,8 +741,9 @@ FUNCTION {proceedings}
   organization output                           % a nonempty organization
   publisher output                              % here
   new.block
-  %note output
   output.year.check                                     % apalike
+  new.block
+  note output                                           % versão consultada, após o ano
   fin.entry
 }
 
@@ -748,8 +759,9 @@ FUNCTION {techreport}
   institution "institution" output.check
   address output
   new.block
-  %note output
   output.year.check                                     % apalike
+  new.block
+  note output                                           % versão consultada, após o ano
   fin.entry
 }
 
