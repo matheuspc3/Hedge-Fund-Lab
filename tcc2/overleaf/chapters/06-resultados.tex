@@ -96,7 +96,7 @@ Nas duas famílias que recebem decisão inferencial, H0 não é rejeitada: nem a
 \section{Evolução Arquitetural entre as Versões}
 \label{sec:res-evolucao}
 
-A pergunta secundária do estudo (Seção~\ref{sec:met-caracterizacao}) é arquitetural: mantidos o modelo, a quantidade de agentes, os dados e a execução, quanto do comportamento da carteira Multiagentes depende da especialização dos analistas e das regras determinísticas aplicadas sobre a proposta do gestor. As intervenções de cada versão estão descritas na Seção~\ref{sec:arq-evolucao} (Tabelas~\ref{tab:evolucao-versoes} e~\ref{tab:constantes-v3}); esta seção apresenta seus efeitos observados. Como as cinco referências são idênticas nas três campanhas, as diferenças entre versões pertencem à carteira Multiagentes, mas são atribuíveis ao conjunto de intervenções de cada versão, e não a mecanismos isolados. A Tabela~\ref{tab:res-evolucao} resume os indicadores comparados, e a Figura~\ref{fig:res-comite} destaca dois deles: a distribuição dos placares do comitê e o RSI médio das operações executadas.
+A pergunta secundária do estudo (Seção~\ref{sec:met-caracterizacao}) é arquitetural: mantidos o modelo, a quantidade de agentes, os dados e a execução, quanto do comportamento da carteira Multiagentes depende da especialização dos analistas e das regras determinísticas aplicadas sobre a proposta do gestor. As intervenções de cada versão estão descritas na Seção~\ref{sec:arq-evolucao} (Tabelas~\ref{tab:evolucao-versoes} e~\ref{tab:constantes-v3}); esta seção apresenta seus efeitos observados. Como as cinco referências são idênticas nas três campanhas, as diferenças entre versões pertencem à carteira Multiagentes, mas são atribuíveis ao conjunto de intervenções de cada versão, e não a mecanismos isolados. A Tabela~\ref{tab:res-evolucao} resume os indicadores comparados, e a Figura~\ref{fig:res-comite} destaca dois deles: a distribuição dos votos no sinal vencedor e o RSI médio das operações executadas.
 
 \begin{table}[H]
 \centering
@@ -112,7 +112,7 @@ Posição entre as seis carteiras & 6.ª & 6.ª & 2.ª \\
 Operações pós-entrada (compras/vendas) & 86 (50/36) & 38 (22/16) & 81 (29/52) \\
 Saídas totais (posição zerada) & 9 & 10 & 0 \\
 Pareceres unânimes 5--0 (\%) & 83{,}01 & 15{,}13 & 4{,}03 \\
-Pareceres com consenso mínimo 3--2 (\%) & 7{,}84 & 65{,}66 & 45{,}10 \\
+Pareceres com consenso mínimo, de três votos (\%) & 7{,}84 & 65{,}66 & 45{,}10 \\
 RSI médio do sinal COMPRA / VENDA & 63{,}17 / 35{,}07 & 57{,}42 / 38{,}67 & 35{,}11 / 68{,}96 \\
 RSI médio das compras / vendas executadas & 60{,}51 / 36{,}06 & 58{,}54 / 40{,}98 & 39{,}26 / 69{,}00 \\
 Ativos com preço médio de venda $>$ compra & 1 de 5 & 1 de 5 & 5 de 5 \\
@@ -134,7 +134,7 @@ Custo conhecido estimado de inferência (US\$) & 7{,}44 & 8{,}92 & 8{,}63 \\
 \begin{axis}[
   name=pa, ybar stacked, bar width=22pt, width=0.5\textwidth, height=6.8cm,
   symbolic x coords={v1,v2,v3}, xtick=data, ymin=0, ymax=100,
-  enlarge x limits=0.25, ylabel={Pareceres (\%)}, title={(a) Placar do comitê},
+  enlarge x limits=0.25, ylabel={Pareceres (\%)}, title={(a) Votos no sinal vencedor},
   title style={font=\small}, label style={font=\small}, tick label style={font=\footnotesize},
   ymajorgrids, grid style={gray!20},
   legend style={at={(0.5,-0.14)}, anchor=north, legend columns=2, font=\footnotesize,
@@ -142,11 +142,11 @@ Custo conhecido estimado de inferência (US\$) & 7{,}44 & 8{,}92 & 8{,}63 \\
   legend cell align=left,
 ]
 \addplot[fill=black!85, draw=black] coordinates {(v1,83.01) (v2,15.13) (v3,4.03)};
-\addlegendentry{5--0}
+\addlegendentry{5 votos}
 \addplot[fill=black!55, draw=black] coordinates {(v1,9.15) (v2,8.03) (v3,36.64)};
-\addlegendentry{4--1}
+\addlegendentry{4 votos}
 \addplot[fill=black!25, draw=black] coordinates {(v1,7.84) (v2,65.66) (v3,45.10)};
-\addlegendentry{3--2}
+\addlegendentry{3 votos}
 \addplot[fill=white, draw=black] coordinates {(v1,0) (v2,11.18) (v3,14.23)};
 \addlegendentry{Sem consenso}
 \end{axis}
@@ -169,12 +169,12 @@ Custo conhecido estimado de inferência (US\$) & 7{,}44 & 8{,}92 & 8{,}63 \\
 \addlegendentry{Vendas}
 \end{axis}
 \end{tikzpicture}
-\caption{Comportamento do comitê e das operações da carteira Multiagentes por versão: (a) distribuição dos placares do sinal vencedor, em percentual dos pareceres com análise completa (765 na v1, 760 na v2 e 745 na v3); (b) RSI médio das compras e das vendas executadas.}
+\caption{Comportamento do comitê e das operações da carteira Multiagentes por versão: (a) distribuição do número de votos no sinal vencedor, em percentual dos pareceres com análise completa (765 na v1, 760 na v2 e 745 na v3); (b) RSI médio das compras e das vendas executadas.}
 \label{fig:res-comite}
 \par\smallskip\footnotesize Fonte: elaborado pelos autores, a partir do documento mestre do replay (\texttt{evolucao\_replay\_v1\_v2\_v3\_tcc.md}, Seção 5.4 e Tabela~\ref{tab:res-evolucao}); em cada versão, as quatro categorias do painel (a) somam 100\%.
 \end{figure}
 
-A Figura~\ref{fig:res-comite} mostra que a unanimidade da v1 deu lugar, na v2, a um comitê dominado por placares 3--2 e, na v3, a um comitê com predomínio de 3--2 e 4--1 e 14,23\% de pareceres sem consenso. O painel (b) mostra que a ordem dos RSI se inverteu apenas na v3: nas duas primeiras versões, as compras ocorreram com RSI mais alto que as vendas, e na v3, mais baixo.
+A Figura~\ref{fig:res-comite} mostra que a unanimidade da v1 deu lugar, na v2, a um comitê dominado por consensos mínimos, de três votos, e, na v3, a um comitê com predomínio de consensos de três e de quatro votos e 14,23\% de pareceres sem consenso. O painel (b) mostra que a ordem dos RSI se inverteu apenas na v3: nas duas primeiras versões, as compras ocorreram com RSI mais alto que as vendas, e na v3, mais baixo.
 
 \subsection{Diagnóstico da versão v1}
 \label{sec:res-v1}
@@ -186,7 +186,7 @@ A auditoria da campanha v1 descartou a hipótese de ativo esquecido --- os cinco
     \item \textbf{Compra no topo e venda no fundo.} O preço médio das compras superou o das vendas em quatro dos cinco ativos: WEGE3 (R\$~47,41 contra R\$~44,79), ITUB4 (R\$~44,07 contra R\$~40,61), VALE3 (R\$~83,46 contra R\$~78,85) e PETR4 (R\$~44,77 contra R\$~42,81). O sinal de COMPRA surgia com RSI médio de 63,17 e preço 7,82\% acima da média de 50 pregões; o de VENDA, com RSI médio de 35,07 e preço 8,64\% abaixo dela. Em WEGE3, único ativo em alta no período, o Buy \& Hold ganhou R\$~603,40 e a Bollinger 20/2, R\$~5.454,99, enquanto a v1 perdeu R\$~5.443,38 em três ciclos de saída e reentrada.
     \item \textbf{Veto de volatilidade bloqueando saídas.} Dos 41 vetos de risco, 40 decorreram da regra dura de volatilidade. Em 25 pares ativo-pregão havia consenso técnico de VENDA com posição aberta, concentrados em BBAS3 e ITUB4 entre 27/10 e 12/11, mas a conversão de VETADO em MANTER impediu a redução, justamente quando a volatilidade aumentava.
     \item \textbf{Concentração extrema e compras residuais.} Em 101 dos 153 pregões (66,01\%), a carteira teve apenas dois ativos com peso de pelo menos 2\%, com picos de 77,49\% em VALE3, 71,40\% em PETR4 e 66,05\% em WEGE3; no extremo oposto, houve oito compras com valor inferior a R\$~2.000.
-    \item \textbf{Ausência de diversidade no comitê.} Das 765 votações, 635 (83,01\%) foram unânimes e nenhuma ficou sem consenso. Com o mesmo modelo, o mesmo \textit{prompt} e as mesmas evidências, a variação da semente, mesmo com temperatura 1,0, não produziu diversidade de critério: na prática, os cinco analistas atuaram como um único classificador de tendência.
+    \item \textbf{Ausência de diversidade no comitê.} Das 765 votações, 635 (83,01\%) foram unânimes e nenhuma ficou sem consenso. Com o mesmo modelo, o mesmo \textit{prompt} e as mesmas evidências, cinco chamadas independentes, mesmo com temperatura 1,0, não produziram diversidade de critério: na prática, os cinco analistas atuaram como um único classificador de tendência.
 \end{enumerate}
 
 Os achados foram agrupados em quatro gargalos: trava de caixa (achado 1), concentração e ordens residuais (achado 4), veto simétrico (achado 3) e comitê homogêneo e pró-cíclico (achados 2 e 5). O quinto achado é coerente com a literatura discutida no Capítulo~\ref{cha:relacionados}, segundo a qual a agregação de respostas ajuda quando os raciocínios amostrados são diversos \citep{Wang2023} e seu benefício não é garantido, dependendo da configuração \citep{Smit2024}. A interpretação de que importa a diversidade efetiva entre os membros, e não apenas seu número, é deste trabalho.
@@ -203,7 +203,9 @@ A v2 atacou os quatro gargalos com o \textit{Trim-to-Fund}, o teto de 30\% e a o
     \item \textbf{Comitê:} a unanimidade caiu de 83,01\% para 15,13\%, com 499 placares de consenso mínimo (65,66\%) e 85 pareceres sem consenso.
 \end{itemize}
 
-A melhora concentrou-se em um único ativo: o ganho de R\$~3.596,27 em PETR4 supera o ganho total da versão, e os outros quatro ativos, somados, pioraram R\$~31,41. Três limitações persistiram. Primeiro, a quebra da unanimidade não alterou o momento das decisões na mesma proporção: o perfil de execução continuou pró-cíclico, com RSI médio de 58,54 nas compras e 40,98 nas vendas. O diagnóstico atribui esse viés ao desempate pelo analista de regime nos placares 3--2, interpretação que os dados confirmam quanto à contagem dos placares e ao perfil resultante, mas não quanto ao voto de cada cadeira. Segundo, dez das 16 vendas zeraram a posição, e o preço médio de compra superou o de venda em quatro ativos (WEGE3, VALE3, ITUB4 e BBAS3); PETR4 foi o único ativo sem saída total e o único com resultado positivo.
+% Votos por cadeira: campo votes de exports/explorer.json da v2, pregões COMPLETED
+% (497 placares 3-2-0 e 2 de 3-1-1 compõem os 499 consensos mínimos).
+A melhora concentrou-se em um único ativo: o ganho de R\$~3.596,27 em PETR4 supera o ganho total da versão, e os outros quatro ativos, somados, pioraram R\$~31,41. Três limitações persistiram. Primeiro, a quebra da unanimidade não alterou o momento das decisões na mesma proporção: o perfil de execução continuou pró-cíclico, com RSI médio de 58,54 nas compras e 40,98 nas vendas. O diagnóstico atribui esse viés ao desempate pelo analista de regime nos placares 3--2, e os votos individuais confirmam o mecanismo: em 482 dos 497 placares 3--2, os dois analistas de tendência votaram juntos, os dois de reversão também, e o quinto analista decidiu entre os dois blocos. Segundo, dez das 16 vendas zeraram a posição, e o preço médio de compra superou o de venda em quatro ativos (WEGE3, VALE3, ITUB4 e BBAS3); PETR4 foi o único ativo sem saída total e o único com resultado positivo.
 
 Terceiro, surgiu um arrasto de caixa (\textit{cash drag}). As recomendações de COMPRA caíram de 273 na v1 para 106 na v2, contra 537 de MANTER, e o teto de 30\% por ativo limitou a reaplicação do caixa: o caixa médio foi de 24,69\% do patrimônio, superou 30\% em 65 pregões, atingiu 67,74\% e terminou em 45,86\%, com a carteira posicionada em apenas dois ativos (455 PETR4 e 490 WEGE3) e R\$~39.321,44 em caixa não remunerado. Com dois ativos e teto de 30\% cada, ao menos 40\% do capital fica estruturalmente parado. A Figura~\ref{fig:replay-caixa} mostra a trajetória do caixa nas três versões.
 
@@ -214,7 +216,7 @@ Terceiro, surgiu um arrasto de caixa (\textit{cash drag}). As recomendações de
 
 A v3 manteve a topologia 5 + 1 + 1 e alterou a composição do comitê e as regras do gestor: cinco lentes especialistas distintas, travas sobre consensos mínimos em extremos, memória contábil de posição, piso de posição-núcleo de 8\%, venda escalonada limitada a 45\% da posição, regra contra recompra mais cara e recomposição contra o arrasto de caixa (Seção~\ref{sec:arq-evolucao}). O patrimônio final foi de R\$~100.067,36 (+0,07\%), R\$~14.323,79 acima da v2 e R\$~17.888,65 acima da v1. A carteira ficou acima do Buy \& Hold (+R\$~11.276,25), da SMA 50/200 (+R\$~11.200,68), da Equal Weight 63d (+R\$~10.198,07) e da Mínima Variância 252/63 (+R\$~4.252,52), e abaixo da Bollinger 20/2 ($-$R\$~4.819,69). Os efeitos observados foram os seguintes.
 
-\paragraph*{Diversidade do comitê.} A unanimidade caiu para 4,03\% dos pareceres, com 36,64\% de placares 4--1, 45,10\% de 3--2 e 14,23\% sem consenso.
+\paragraph*{Diversidade do comitê.} A unanimidade caiu para 4,03\% dos pareceres, com 36,64\% de placares 4--1, 45,10\% de consensos de três votos (24,56\% no placar 3--2 e 20,54\% no 3--1--1, em que os dois votos restantes se dividem entre os outros sinais) e 14,23\% sem consenso.
 
 \paragraph*{Inversão do perfil de execução.} A relação entre sinal e estado técnico do ativo, pró-cíclica nas duas primeiras versões, inverteu-se. O RSI médio do sinal de COMPRA passou a 35,11 e o do sinal de VENDA, a 68,96; nas operações executadas, a 39,26 nas compras e 69,00 nas vendas. A diferença entre o RSI médio das compras e o das vendas executadas passou de +24,45 (v1) e +17,56 (v2) para $-29{,}74$. As compras ocorreram, em média, com preço 3,69\% abaixo da média de 50 pregões e a 0,93\% da banda inferior; as vendas, com preço 11,09\% acima dessa média e a 0,52\% da banda superior.
 
@@ -231,7 +233,7 @@ A v3 manteve a topologia 5 + 1 + 1 e alterou a composição do comitê e as regr
 \section{Discussão}
 \label{sec:res-discussao}
 
-\paragraph*{O que os resultados permitem afirmar.} Primeiro, no replay, H1 e H2 não são sustentadas: H0 não é rejeitada para o contraste de tendência contra pesos iguais nem para a família de contrastes da carteira Multiagentes pré-especificada. Segundo, a versão pré-especificada teve, descritivamente, o menor patrimônio final, o maior \textit{drawdown} máximo e o maior giro entre as oito carteiras, e a auditoria identificou os mecanismos que produziram esse resultado; trata-se de um resultado negativo, registrado como tal. Terceiro, dentro desta trajetória e sob estas regras, a especialização das lentes e a governança determinística mudaram de forma mensurável o comportamento da carteira: menos unanimidade, inversão do momento de compra e venda, fim das saídas totais, menor concentração, captura integral de proventos e patrimônio final R\$~17.888,65 acima da linha de base. Quarto, mantido o número de agentes, a diversidade efetiva do comitê dependeu da diferenciação das funções atribuídas a eles: sementes distintas não produziram diversidade, e lentes duplicadas formaram blocos de voto que reproduziram o viés do bloco majoritário.
+\paragraph*{O que os resultados permitem afirmar.} Primeiro, no replay, H1 e H2 não são sustentadas: H0 não é rejeitada para o contraste de tendência contra pesos iguais nem para a família de contrastes da carteira Multiagentes pré-especificada. Segundo, a versão pré-especificada teve, descritivamente, o menor patrimônio final, o maior \textit{drawdown} máximo e o maior giro entre as oito carteiras, e a auditoria identificou os mecanismos que produziram esse resultado; trata-se de um resultado negativo, registrado como tal. Terceiro, dentro desta trajetória e sob estas regras, a especialização das lentes e a governança determinística mudaram de forma mensurável o comportamento da carteira: menos unanimidade, inversão do momento de compra e venda, fim das saídas totais, menor concentração, captura integral de proventos e patrimônio final R\$~17.888,65 acima da linha de base. Quarto, mantido o número de agentes, a diversidade efetiva do comitê dependeu da diferenciação das funções atribuídas a eles: chamadas independentes ao mesmo modelo não produziram diversidade, e lentes duplicadas formaram blocos de voto que reproduziram o viés do bloco majoritário.
 
 \paragraph*{O que os resultados não permitem afirmar.} Os resultados não permitem afirmar que a v3 seja superior às referências fora deste período, que a ordenação se repita em outro regime, que algum mecanismo isolado seja responsável pelo ganho ou que o resultado represente benefício financeiro esperado. As razões são as ameaças da Seção~\ref{sec:met-ameacas}, que se manifestam concretamente nos resultados:
 
