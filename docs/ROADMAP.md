@@ -1,6 +1,6 @@
 # Roadmap do Hedge-Fund-Lab
 
-Atualizado em **17/11/2026**. Plano de trabalho a partir da V7.6.5.
+Atualizado em **21/11/2026**. Plano de trabalho a partir da V7.6.5.
 Este é o planejamento ativo. Especificações científicas, aprovações e autorizações
 continuam em seus documentos próprios; um checkbox aqui não as substitui.
 
@@ -11,6 +11,20 @@ Ela define o destino do produto; este roadmap define a ordem para chegar lá.
 [Documentação e evidências](README.md)
 
 ## Objetivo e ponto de partida
+
+**21/11 — correções da auditoria pré-orientador, TCC-02/03:** quatro auditorias
+(`tcc2/agent-reports/AUDITORIA_PRE_ORIENTADOR - *.md`) consolidadas e reconferidas
+em [CONSOLIDACAO_AUDITORIAS_21NOV.md](../tcc2/agent-reports/CONSOLIDACAO_AUDITORIAS_21NOV.md);
+plano enxuto escolhido por Lucas (só texto e `.bib`, sem nova execução). Corrigidos:
+descrição do comitê (as sementes 10001–10005 nunca foram enviadas ao provedor; "3–2"
+incluía 3–1–1; blocos de voto da v2 conferidos por cadeira, 482 de 497), seleção da
+literatura descrita como conferida pela busca, declaração do uso de IA (Seção 5.1),
+códigos DP fora do texto impresso, afirmações factuais dos Caps. 4–7 e Seção 6.5,
+v2 no Resumo, versão consultada de cada obra no `.bib` (`note` religado no
+`apalike.bst`), PDF do CDI como elaborado pelos autores, pasta `references/` e
+verificação de citações fora do repositório oficial. `main.pdf` recompilado (105 p.,
+`check_build.py` 6/6). Próximo passo: revisão de Lucas e Matheus, envio ao `origin`
+e recriação do repositório oficial com `scripts/preparar_repo_professor.sh`.
 
 **16–17/11 — monografia reescrita em torno do replay v1/v2/v3, DP-37 /
 REPLAY-01–03 → TCC-01/02:** enquadramento escolhido por Lucas: H1, H2 e H0 do
