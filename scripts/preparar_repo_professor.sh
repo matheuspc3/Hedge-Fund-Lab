@@ -8,6 +8,8 @@
 # NAO envia nada: ao final imprime o comando de push.
 #
 # Uso (na raiz do repo, Git Bash): bash scripts/preparar_repo_professor.sh
+# Com --do-zero, refaz o main oficial a partir do "Initial commit" do orientador, em vez de
+# acrescentar ao main atual; o envio passa a exigir push --force.
 set -euo pipefail
 export MSYS_NO_PATHCONV=1 FILTER_BRANCH_SQUELCH_WARNING=1
 
@@ -33,8 +35,11 @@ git fetch -q origin
 git fetch -q professor
 
 # Se o PR ainda esta aberto, continua a branch dele; senao parte do main oficial.
+# Com --do-zero, parte do primeiro commit do main oficial (fim da cadeia de primeiros pais).
+DO_ZERO=0; [ "${1:-}" = "--do-zero" ] && DO_ZERO=1
 base=professor/main
 git rev-parse -q --verify "refs/remotes/professor/$BRANCH" >/dev/null && base="professor/$BRANCH"
+[ "$DO_ZERO" = 1 ] && base=$(git rev-list --first-parent professor/main | tail -n 1)
 
 raiz=$(git rev-parse --show-toplevel)
 wt=$(mktemp -d)
@@ -58,7 +63,7 @@ if ! git merge -q --allow-unrelated-histories --no-edit \
   git checkout --theirs README.md
   { git show _filtrado:.gitignore
     printf '\n# --- template original do repositorio do TCC (R) ---\n'
-    git show professor/main:.gitignore; } > .gitignore
+    git show "$base":.gitignore; } > .gitignore
   git add README.md .gitignore
   git commit -q --no-edit
 fi
@@ -69,4 +74,8 @@ vazou=$(git log --name-only --pretty=format: HEAD | grep -E '^(\.claude/|\.obsid
 
 git branch -D -q _filtrado
 echo "OK: $(git rev-list --count HEAD) commits em $BRANCH (projeto original: $(git rev-list --count origin/main))."
-echo "Para enviar: git push professor $BRANCH"
+if [ "$DO_ZERO" = 1 ]; then
+  echo "Para enviar (substitui o main oficial): git push --force professor $BRANCH:main"
+else
+  echo "Para enviar: git push professor $BRANCH"
+fi
