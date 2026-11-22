@@ -1,7 +1,7 @@
 """Grifa nos PDFs das referências os trechos que sustentam cada citação do TCC.
 
 Uso (na raiz do repositório):
-    python tcc2/scripts/grifar_referencias.py tcc2/overleaf/referencias/grifos.jsonl
+    python tcc2/scripts/grifar_referencias.py tcc2/verificacao-citacoes/grifos.jsonl
 
 Requer PyMuPDF (`pip install pymupdf`), que NÃO é dependência do projeto: rode com um
 ambiente à parte. Cada linha do .jsonl é um grifo:
