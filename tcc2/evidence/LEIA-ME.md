@@ -65,8 +65,8 @@ originais e não funcionam a partir daqui.
 | `relatorios/inventario_replay_continuo_2026-11-13.md` | `reports/` | Origem dos dados, convenções e reparos da campanha |
 | `relatorios/REPLAY_MULTIATIVOS.md` | `docs/` | Contrato do replay e como abrir o explorador |
 | `dados/auditoria-v1/` (11 arquivos) | `output/auditoria-replay-20261115/` | Votos, sinais, posições e preços médios da v1; `verificacao.json` |
-| `dados/auditoria-v2/` (7 arquivos) | `output/auditoria-replay-v2/` | Comparativo v1 × v2 em JSON e CSV |
-| `dados/auditoria-v3/` (10 arquivos) | `output/auditoria-replay-v3/` | Comparativo v1 × v2 × v3 em JSON e CSV |
+| `dados/auditoria-v2/` (8 arquivos) | `output/auditoria-replay-v2/` | Comparativo v1 × v2 em JSON e CSV; `votos_individuais.csv` gerado por `tcc2/scripts/votos_replay.py` a partir do explorador |
+| `dados/auditoria-v3/` (11 arquivos) | `output/auditoria-replay-v3/` | Comparativo v1 × v2 × v3 em JSON e CSV; `votos_individuais.csv` gerado por `tcc2/scripts/votos_replay.py` a partir do explorador |
 | `dados/series-v1/`, `series-v2/`, `series-v3/` | `data/replays/<versão>/exports/` | `daily.csv` (918 estados diários por versão), `dividends.csv`, `manifest.json`; base para curvas, drawdown e Sharpe |
 | `telas/preview-desktop.jpg` | `data/replays/.../exports/` | Captura do explorador, candidata a figura |
 
