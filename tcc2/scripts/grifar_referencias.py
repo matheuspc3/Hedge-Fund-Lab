@@ -22,7 +22,7 @@ from pathlib import Path
 import pymupdf
 
 REPO = Path(__file__).resolve().parents[2]
-REFS = REPO / "tcc2" / "overleaf" / "referencias"
+REFS = REPO / "tcc2" / "overleaf" / "references"
 ORIG = REPO / "output" / "referencias-originais"
 
 

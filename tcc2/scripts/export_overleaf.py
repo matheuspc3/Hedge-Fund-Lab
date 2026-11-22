@@ -21,7 +21,7 @@ sem_refs = "--sem-referencias" in sys.argv
 
 def entra(p):
     rel = p.relative_to(PROJETO)
-    if rel.parts[0] == "referencias" and sem_refs:
+    if rel.parts[0] == "references" and sem_refs:
         return False
     return not (len(rel.parts) == 1 and p.stem == "main" and p.suffix != ".tex")
 

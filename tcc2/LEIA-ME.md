@@ -2,7 +2,7 @@
 
 | Pasta | O que tem |
 |---|---|
-| `overleaf/` | O projeto LaTeX completo, exatamente como sobe para o Overleaf: `main.tex`, classe, estilo bibliográfico, `references.bib`, `ficha.pdf` (exemplo do modelo, até a biblioteca emitir a definitiva), `chapters/`, `figures/`, `images/` e `referencias/` (só os PDFs das obras citadas, grifados, com o nome da chave do `.bib`). O `main.pdf` é versionado; os auxiliares da compilação são ignorados pelo Git. |
+| `overleaf/` | O projeto LaTeX completo, exatamente como sobe para o Overleaf: `main.tex`, classe, estilo bibliográfico, `references.bib`, `ficha.pdf` (exemplo do modelo, até a biblioteca emitir a definitiva), `chapters/`, `figures/`, `images/` e `references/` (só os PDFs das obras citadas, grifados, com o nome da chave do `.bib`). O `main.pdf` é versionado; os auxiliares da compilação são ignorados pelo Git. |
 | `verificacao-citacoes/` | Conferência das citações contra os PDFs (`VERIFICACAO_CITACOES.md`) e registro dos grifos (`grifos.jsonl`, entrada de `scripts/grifar_referencias.py`). Fica fora de `overleaf/` para não ir ao Overleaf. |
 | `scripts/` | Geradores e verificações: tabelas e figuras do replay (`metricas_replay.py`, `bootstrap_replay.py`), checagem do build (`check_build.py`), pacote do Overleaf (`export_overleaf.py`), grifos das referências (`grifar_referencias.py`) e PDF do CDI (`cdi_pdf.py`). |
 | `evidence/` | Material-fonte da escrita (cópias datadas de documentos, dados do replay, busca sistemática, CDI). Índice em `evidence/LEIA-ME.md`. |
