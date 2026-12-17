@@ -105,7 +105,7 @@ evidências, reexecutar one-shot consumida ou abrir holdout por seguir este índ
 
 - [Decisões pendentes do pré-registro](evidence/hfl_methodology_ux_review_v761/PREREGISTRATION_DECISIONS.md)
   e [erratas formais](evidence/hfl_methodology_ux_review_v761/FORMAL_ERRATA.md).
-- [Materiais da faculdade](faculdade/) e [fonte da monografia](faculdade/monografia/main.tex).
+- O material acadêmico foi separado da aplicação. Os caminhos antigos podem ser consultados em `d6be488`.
 - [Arquivo histórico](archive/README.md): planos, resumos e documentação técnica superados.
 
 Ao citar um resultado, registrar tratamento/run, arquivo, sessão, versão/hash e
@@ -115,7 +115,7 @@ e pisos de custo não são fatura confirmada; conformidade não é rentabilidade
 ## Organização no Obsidian e manutenção
 
 O vault é a raiz `Hedge-Fund-Lab`, com `.obsidian` criado pelo usuário. Favoritar
-[INICIO](../INICIO.md); notas, contratos, evidências e monografia já estão no vault.
+[INICIO](../INICIO.md); notas, contratos e evidências estão no vault.
 Usar links Markdown relativos e explícitos; não duplicar arquivos para outro vault.
 As configurações pessoais existentes permanecem intactas.
 

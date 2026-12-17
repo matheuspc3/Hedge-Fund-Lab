@@ -1,6 +1,6 @@
 # Roadmap do Hedge-Fund-Lab
 
-Atualizado em **21/11/2026**. Plano de trabalho a partir da V7.6.5.
+Atualizado em **17/12/2026**. Plano de trabalho a partir da V7.6.5.
 Este é o planejamento ativo. Especificações científicas, aprovações e autorizações
 continuam em seus documentos próprios; um checkbox aqui não as substitui.
 
@@ -12,9 +12,17 @@ Ela define o destino do produto; este roadmap define a ordem para chegar lá.
 
 ## Objetivo e ponto de partida
 
+**17/12/2026 — Separação do material acadêmico (TCC-02/03).** A parte de
+redação e entrega saiu da árvore da aplicação. O próximo passo de UX-M6
+(DP-16) é separar a navegação antiga das dependências que o radar e as
+carteiras ainda usam. Preservar o ciclo diário (DP-34), as fontes verificadas
+e os replays (DP-37) durante essa etapa.
+
+### Histórico anterior à separação
+
 **21/11 — correções da auditoria pré-orientador, TCC-02/03:** quatro auditorias
 (`tcc2/agent-reports/AUDITORIA_PRE_ORIENTADOR - *.md`) consolidadas e reconferidas
-em [CONSOLIDACAO_AUDITORIAS_21NOV.md](../tcc2/agent-reports/CONSOLIDACAO_AUDITORIAS_21NOV.md);
+em CONSOLIDACAO_AUDITORIAS_21NOV.md (`tcc2/agent-reports/CONSOLIDACAO_AUDITORIAS_21NOV.md` no histórico);
 plano enxuto escolhido por Lucas (só texto e `.bib`, sem nova execução). Corrigidos:
 descrição do comitê (as sementes 10001–10005 nunca foram enviadas ao provedor; "3–2"
 incluía 3–1–1; blocos de voto da v2 conferidos por cadeira, 482 de 497), seleção da
@@ -43,7 +51,7 @@ SMA e Bollinger sem sinal, iguais ao Buy & Hold. MiKTeX instalado em 17/11 para
 compilar. Pendente: revisão de Lucas e Matheus e commit.
 
 **16/11 — monografia na `main` e material de escrita, TCC-02/03:** `tcc2/`
-integrada (`e5b835e`) e [material-fonte reunido](../tcc2/evidence/LEIA-ME.md)
+integrada (`e5b835e`) e material-fonte reunido (`tcc2/evidence/LEIA-ME.md` no histórico)
 por cópia, com manifesto de hashes. A monografia ainda não cita o replay
 abril–novembro. Próximo passo: alinhar os capítulos 5 a 7 (TCC-01), calcular
 métricas de risco e gerar figuras.
@@ -690,7 +698,7 @@ não mudar rótulos ou promover a exportação sintética.
 
 [Decisões do pré-registro](evidence/hfl_methodology_ux_review_v761/PREREGISTRATION_DECISIONS.md) ·
 [Erratas formais](evidence/hfl_methodology_ux_review_v761/FORMAL_ERRATA.md) ·
-[Monografia](faculdade/monografia/main.tex).
+Monografia (histórico em `d6be488`).
 
 ## Pendências técnicas transversais
 

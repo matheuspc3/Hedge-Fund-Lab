@@ -21,5 +21,6 @@ output/
 .idea/
 .obsidian/
 hedgefundlab.db
-# Monografia do TCC2 (LaTeX e PDFs de referencia): fora da imagem do servidor.
+# Materiais acadêmicos locais ficam fora da imagem.
 tcc2/
+defesa/

@@ -1,9 +1,17 @@
 # Estado atual do Hedge-Fund-Lab
 
+**17/12/2026 — Aplicação e material acadêmico.** A monografia, os modelos da faculdade, o roteiro da
+defesa e o utilitário de preparação do repositório acadêmico ficaram fora
+desta árvore de desenvolvimento. Os caminhos acadêmicos abaixo referem-se
+ao histórico até `d6be488`. As evidências operacionais em `docs/evidence/`,
+os dados locais, os executores e as telas continuam como estavam.
+
+## Histórico
+
 **16/11 — monografia integrada à `main` e material de escrita reunido, DP-37 /
 TCC-02/03:** branch `tcc2` (monografia do TCC 2 em LaTeX, autoria de Matheus)
 integrada à `main` sem conflito no commit `e5b835e`; pasta `tcc2/` excluída da
-imagem do servidor pelo `.dockerignore`. Em [tcc2/evidence](../tcc2/evidence/LEIA-ME.md)
+imagem do servidor pelo `.dockerignore`. Em tcc2/evidence (`tcc2/evidence/LEIA-ME.md` no histórico)
 ficaram cópias byte a byte de 71 arquivos-fonte (direção, arquitetura, método
 H2, relatórios e dados do replay abril–novembro, pilotos, operação diária), com
 índice e manifesto de hashes; os originais não foram movidos. Achados: a
